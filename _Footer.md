@@ -1,0 +1,1 @@
+Copyright (C) 2025 Auteur Art & Technology, LLC. All rights reserved.
