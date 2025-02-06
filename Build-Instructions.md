@@ -16,10 +16,12 @@ Oktopus is a TR-369 Controller. This open source is located on Github at [OktopU
 
 ### Oktopus Quick Start
 
-To get started quickly, see this [Getting Started](https://docs.oktopus.app.br/getting-started/installation) web page.
+To get started quickly, do the following:
 
 ~~~~~
-wget https://github.com/OktopUSP/oktopus/archive/refs/heads/main.zip && unzip main && cd oktopus-main/deploy/compose && COMPOSE_PROFILES=nats,controller,cwmp,mqtt,stomp,ws,adapter,frontend docker compose up -d
+git clone git@github.com:Mark-Millard/oktopus.git
+cd oktopus/deploy/compose
+COMPOSE_PROFILES=nats,controller,cwmp,mqtt,stomp,ws,adapter,frontend docker compose up -d
 ~~~~~
 
 This will build and start 15 docker images and one docker network.
@@ -68,7 +70,7 @@ To use the Gui, simply type "_localhost:80_" in a web browser.
 #### GUI Credentials
 
 ~~~~~
-User: mark.s.millard@gmail.com
+User: msm@auteurtechnology.com
 Password: msm@OKTO#100
 ~~~~~
 
@@ -77,7 +79,7 @@ Password: msm@OKTO#100
 To stop the Docker containers, use
 
 ~~~~~
-$ cd oktopus-main/deploy/compose
+$ cd oktopus/deploy/compose
 $ ./stop.sh
 ~~~~~
 
@@ -86,7 +88,7 @@ $ ./stop.sh
 To run the Docker containers, use
 
 ~~~~~
-$ cd oktopus-main/deploy/compose
+$ cd oktopus/deploy/compose
 $ ./run.sh
 ~~~~~
 
@@ -101,7 +103,7 @@ The agent is a piece of software that runs on the CPE or IoT device and is respo
 To execute the USP Agent with MQTT MTP, do the following:
 
 ~~~~~
-$ cd oktopus-main
+$ cd oktopus
 $ docker run -d -v $(pwd)/agent/oktopus-mqtt-obuspa.txt:/obuspa/oktopus-mqtt-obuspa.txt --network host --name obuspa-mqtt oktopusp/obuspa:latest obuspa -r /obuspa/oktopus-mqtt-obuspa.txt -p -v4 -i lo
 ~~~~~
 
@@ -112,7 +114,7 @@ This will create the Docker image, **oktopusp/obuspa:latest**, and run the agent
 To execute the USP Agent with Websockets MTP, do the following:
 
 ~~~~~
-$ cd oktopus-main
+$ cd oktopus
 $ docker run -d -v $(pwd)/agent/oktopus-websockets-obuspa.txt:/obuspa/oktopus-websockets-obuspa.txt --network host --name obuspa-websockets oktopusp/obuspa:latest obuspa -r /obuspa/oktopus-websockets-obuspa.txt -p -v4 -i lo
 ~~~~~
 
@@ -123,7 +125,7 @@ This will create the Docker image, **oktopusp/obuspa:latest**, and run the agent
 To execute the USP Agent with STOMP MTP, do the following:
 
 ~~~~~
-$ cd oktopus-main
+$ cd oktopus
 $ docker run -d -v $(pwd)/agent/oktopus-stomp-obuspa.txt:/obuspa/oktopus-stomp-obuspa.txt --network host --name obuspa-stomp oktopusp/obuspa:latest obuspa -r /obuspa/oktopus-stomp-obuspa.txt -p -v4 -i lo
 ~~~~~
 
@@ -147,6 +149,9 @@ The RESTful API can be found at [Oktopus Controller REST API](https://documenter
 
 #### Deleting a Device
 
+>[!Note]
+> This API is not currently implemented in the original Oktopus open source.
+
 ~~~~~
 curl --location --request DELETE 'http://localhost:8000/api/device?id=oktopus-2-stomp%2Coktopus-4-stomp' \
 --header 'Content-Type: application/json' \
@@ -156,6 +161,7 @@ curl --location --request DELETE 'http://localhost:8000/api/device?id=oktopus-2-
 ## Resources
 
   * Broadband User Services Platform Portal: https://usp.technology/
+  * Oktopus Getting Started: https://docs.oktopus.app.br/getting-started/installation
   * Oktopus Controller Installation: https://docs.oktopus.app.br/getting-started/installation/standalone
   * Oktopus Agent Installation: https://docs.oktopus.app.br/getting-started/installation/agent-simulator
   * Oktopus Open Broadband UPS Agent: https://docs.oktopus.app.br/usp-tr-369/architecture#obuspa-open-broadband-user-services-platfrom-agent
