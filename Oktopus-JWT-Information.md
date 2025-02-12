@@ -12,3 +12,5 @@ To acquire a JWT that can be used by the Octopus USP server, do the following:
 
 For example, on Chrome
 
+![Oktopus Controller JWT](https://github.com/Mark-Millard/oktopus/blob/auteur-dev/doc/images/Oktopus_Controller_JWT_2025-02-05.png)
+
