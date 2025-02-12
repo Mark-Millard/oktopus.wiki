@@ -65,7 +65,7 @@ oktopusp/frontend        latest    aeffed1996e4   2 months ago    1.11GB
 
 ### Oktopus GUI
 
-To use the Gui, simply type "_localhost:80_" in a web browser.
+To use the Gui, simply type "_localhost:80_" in a web browser. The first time it runs you will need to register as an Administrator User.
 
 #### GUI Credentials
 
@@ -107,7 +107,7 @@ $ cd oktopus
 $ docker run -d -v $(pwd)/agent/oktopus-mqtt-obuspa.txt:/obuspa/oktopus-mqtt-obuspa.txt --network host --name obuspa-mqtt oktopusp/obuspa:latest obuspa -r /obuspa/oktopus-mqtt-obuspa.txt -p -v4 -i lo
 ~~~~~
 
-This will create the Docker image, **oktopusp/obuspa:latest**, and run the agent within the container using the command _obuspa -r /obuspa/oktopus-mqtt-obuspa.txt -p -v4 -i lo_.
+This will create the Docker image, **oktopusp/obuspa:latest**, and run the agent within the container using the command _obuspa -r /obuspa/oktopus-mqtt-obuspa.txt -p -v4 -i lo_. The Oktopus Controller GUI should show the agent simulator as a registered device using the MQTT MTP.
 
 ### Websockets Message Transfer Protocol (MTP)
 
@@ -118,7 +118,7 @@ $ cd oktopus
 $ docker run -d -v $(pwd)/agent/oktopus-websockets-obuspa.txt:/obuspa/oktopus-websockets-obuspa.txt --network host --name obuspa-websockets oktopusp/obuspa:latest obuspa -r /obuspa/oktopus-websockets-obuspa.txt -p -v4 -i lo
 ~~~~~
 
-This will create the Docker image, **oktopusp/obuspa:latest**, and run the agent within the container using the command _obuspa -r /obuspa/oktopus-websockets-obuspa.txt -p -v4 -i lo_.
+This will create the Docker image, **oktopusp/obuspa:latest**, and run the agent within the container using the command _obuspa -r /obuspa/oktopus-websockets-obuspa.txt -p -v4 -i lo_. The Oktopus Controller GUI should show the agent simulator as a registered device using the Websockets MTP.
 
 ### STOMP Message Transfer Protocol (MTP)
 
@@ -129,7 +129,7 @@ $ cd oktopus
 $ docker run -d -v $(pwd)/agent/oktopus-stomp-obuspa.txt:/obuspa/oktopus-stomp-obuspa.txt --network host --name obuspa-stomp oktopusp/obuspa:latest obuspa -r /obuspa/oktopus-stomp-obuspa.txt -p -v4 -i lo
 ~~~~~
 
-This will create the Docker image, **oktopusp/obuspa:latest**, and run the agent within the container using the command _obuspa -r /obuspa/oktopus-stomp-obuspa.txt -p -v4 -i lo_.
+This will create the Docker image, **oktopusp/obuspa:latest**, and run the agent within the container using the command _obuspa -r /obuspa/oktopus-stomp-obuspa.txt -p -v4 -i lo_. The Oktopus Controller GUI should show the agent simulator as a registered device using the STOMP MTP.
 
 ### Stopping USP Agent
 
@@ -141,11 +141,27 @@ $ docker stop <container_id>
 
 Where _<container_id>_ is the Docker container id for the running USP agent.
 
+>[!Warning]
+> It appears that the Oktopus obuspa agent does not go "Offline" in the Oktopus Controller GUI when the container is stopped. This is probably a bug since the agent is no longer sending a heartbeat.
+
 ## REST API
 
 Note that the GUI does not provide complete control over device management (i.e. removing an offline device). For this you will need to use the REST API.
 
 The RESTful API can be found at [Oktopus Controller REST API](https://documenter.getpostman.com/view/18932104/2s93eR3vQY).
+
+#### Listing Registered Devices
+
+To list the devices registered in the Controller, use the following curl command:
+
+~~~~~
+curl -v --location '[http://10.1.10.58:8000/api/device?page_number=0&page_size=20'](http://10.1.10.58:8000/api/device?page_number=0&page_size=20%27) --header 'Content-Type: application/json' --header 'Authorization: <token>'
+~~~~~
+
+where
+
+  * http://10.1.10.58:8000: URL for Oktopus Controller
+  * <token>: See Oktopus JWT Information - Dallas R&D - Confluence on how to obtain a token for the Oktopus Controller
 
 #### Deleting a Device
 
@@ -158,6 +174,11 @@ curl --location --request DELETE 'http://localhost:8000/api/device?id=oktopus-2-
 --header 'Authorization: <token>'
 ~~~~~
 
+where
+
+  * oktopus-0-stomp: ID of above STOMP obuspa agent example
+  * <token>: See [Oktopus JWT Information - Dallas R&D - Confluence](https://confluence-internal.blb.scom/display/Dal/Oktopus+JWT+Information) on how to obtain a token for the Oktopus Controller
+
 ## Resources
 
   * Broadband User Services Platform Portal: https://usp.technology/
@@ -165,3 +186,4 @@ curl --location --request DELETE 'http://localhost:8000/api/device?id=oktopus-2-
   * Oktopus Controller Installation: https://docs.oktopus.app.br/getting-started/installation/standalone
   * Oktopus Agent Installation: https://docs.oktopus.app.br/getting-started/installation/agent-simulator
   * Oktopus Open Broadband UPS Agent: https://docs.oktopus.app.br/usp-tr-369/architecture#obuspa-open-broadband-user-services-platfrom-agent
+
