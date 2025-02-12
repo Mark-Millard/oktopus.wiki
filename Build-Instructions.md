@@ -1,6 +1,6 @@
 # User Services Platform (USP) - Oktopus
 
-This document contains information on how to configure Ubuntu 22.04 LTS 64-bit linux for open source USP services.
+This document contains information on how to configure Ubuntu 22.04 LTS 64-bit linux for the open source Oktopus Controller USP service.
 
 ## Docker Installation
 
