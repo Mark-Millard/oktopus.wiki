@@ -150,7 +150,7 @@ Note that the GUI does not provide complete control over device management (i.e.
 
 The RESTful API can be found at [Oktopus Controller REST API](https://documenter.getpostman.com/view/18932104/2s93eR3vQY).
 
-#### Listing Registered Devices
+### Listing Registered Devices
 
 To list the devices registered in the Controller, use the following curl command:
 
@@ -163,7 +163,7 @@ where
   * http://10.1.10.58:8000: URL for Oktopus Controller
   * \<token\>: See Oktopus JWT Information - Dallas R&D - Confluence on how to obtain a token for the Oktopus Controller
 
-#### Deleting a Device
+### Deleting a Device
 
 >[!Note]
 > This API is not currently implemented in the original Oktopus open source.
