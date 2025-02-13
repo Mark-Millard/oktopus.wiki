@@ -75,10 +75,21 @@ test> help
 ## Oktopus Controller Databases
 
 ~~~~~
+test> show dbs
 account-mngr  108.00 KiB
 adapter       108.00 KiB
 admin          40.00 KiB
 config        108.00 KiB
 general        12.00 KiB
 local          72.00 KiB
+~~~~~
+
+### Adapter Tables
+
+~~~~~
+test> use adapter
+switched to db adapter
+adapter> show tables
+devices
+adapter>
 ~~~~~
