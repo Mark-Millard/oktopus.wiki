@@ -93,3 +93,9 @@ adapter> show tables
 devices
 adapter>
 ~~~~~
+
+# Resources
+
+* Docker and MongoDB: https://www.mongodb.com/resources/products/compatibilities/docker
+* Docker official image: https://hub.docker.com/_/mongo
+* mongosh documentation: https://www.mongodb.com/docs/mongodb-shell/
