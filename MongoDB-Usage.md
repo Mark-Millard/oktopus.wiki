@@ -99,7 +99,9 @@ adapter>
 ## MongoDB Source
 
  * <project_dir>/backend/services/mtp/adapter/internal/db/
+ * <project_dir>/backend/services/mtp/adapter/internal/reqs
  * <project_dir>/backend/services/controller/internal/db
+ * <project_dir>/backend/services/controller/internal/api
 
 ## MongoDB Go Driver
 
