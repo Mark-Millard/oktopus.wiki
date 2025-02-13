@@ -17,7 +17,7 @@ curl -v --location '[http://10.1.10.58:8000/api/device?page_number=0&page_size=2
 where
 
   * http://10.1.10.58:8000: URL for Oktopus Controller
-  * \<token\>: See Oktopus JWT Information - Dallas R&D - Confluence on how to obtain a token for the Oktopus Controller
+  * \<token\>: See [Oktopus JWT Information](https://github.com/Mark-Millard/oktopus/wiki/Oktopus-JWT-Information) wiki on how to obtain a token for the Oktopus Controller
 
 ### Deleting a Device
 
@@ -33,4 +33,4 @@ curl --location --request DELETE 'http://localhost:8000/api/device?id=oktopus-2-
 where
 
   * oktopus-0-stomp: ID of above STOMP obuspa agent example
-  * \<token\>: See [Oktopus JWT Information - Dallas R&D - Confluence](https://confluence-internal.blb.scom/display/Dal/Oktopus+JWT+Information) on how to obtain a token for the Oktopus Controller
+  * \<token\>: See [Oktopus JWT Information](https://github.com/Mark-Millard/oktopus/wiki/Oktopus-JWT-Information) wiki on how to obtain a token for the Oktopus Controller
