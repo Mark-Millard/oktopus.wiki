@@ -144,41 +144,6 @@ Where _<container_id>_ is the Docker container id for the running USP agent.
 >[!Warning]
 > It appears that the Oktopus obuspa agent does not go "Offline" in the Oktopus Controller GUI when the container is stopped. This is probably a bug since the agent is no longer sending a heartbeat.
 
-## REST API
-
-Note that the GUI does not provide complete control over device management (i.e. removing an offline device). For this you will need to use the REST API.
-
-The RESTful API can be found at [Oktopus Controller REST API](https://documenter.getpostman.com/view/18932104/2s93eR3vQY).
-
-### Listing Registered Devices
-
-To list the devices registered in the Controller, use the following curl command:
-
-~~~~~
-curl -v --location '[http://10.1.10.58:8000/api/device?page_number=0&page_size=20'](http://10.1.10.58:8000/api/device?page_number=0&page_size=20%27) --header 'Content-Type: application/json' --header 'Authorization: <token>'
-~~~~~
-
-where
-
-  * http://10.1.10.58:8000: URL for Oktopus Controller
-  * \<token\>: See Oktopus JWT Information - Dallas R&D - Confluence on how to obtain a token for the Oktopus Controller
-
-### Deleting a Device
-
->[!Note]
-> This API is not currently implemented in the original Oktopus open source.
-
-~~~~~
-curl --location --request DELETE 'http://localhost:8000/api/device?id=oktopus-2-stomp%2Coktopus-4-stomp' \
---header 'Content-Type: application/json' \
---header 'Authorization: <token>'
-~~~~~
-
-where
-
-  * oktopus-0-stomp: ID of above STOMP obuspa agent example
-  * \<token\>: See [Oktopus JWT Information - Dallas R&D - Confluence](https://confluence-internal.blb.scom/display/Dal/Oktopus+JWT+Information) on how to obtain a token for the Oktopus Controller
-
 ## Resources
 
   * Broadband User Services Platform Portal: https://usp.technology/
