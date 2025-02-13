@@ -94,6 +94,15 @@ devices
 adapter>
 ~~~~~
 
+# MongoDB Go Driver
+
+Oktopus Controller uses the [MongoDB Go Driver](https://github.com/mongodb/mongo-go-driver) library.
+
+Package include:
+ * go.mongodb.org/mongo-driver/bson
+ * go.mongodb.org/mongo-driver/mongo
+ * go.mongodb.org/mongo-driver/mongo/options
+
 # Resources
 
 * Docker and MongoDB: https://www.mongodb.com/resources/products/compatibilities/docker
