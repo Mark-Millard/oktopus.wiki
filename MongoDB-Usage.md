@@ -71,3 +71,14 @@ test> help
 
   For more information on usage: https://docs.mongodb.com/manual/reference/method
 ~~~~~
+
+## Oktopus Controller Databases
+
+~~~~~
+account-mngr  108.00 KiB
+adapter       108.00 KiB
+admin          40.00 KiB
+config        108.00 KiB
+general        12.00 KiB
+local          72.00 KiB
+~~~~~
