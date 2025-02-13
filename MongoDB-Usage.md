@@ -8,7 +8,7 @@ Information about Docker and MongoDB container can be found [here](https://www.m
 
 # mongosh
 
-_mongosh_ is a shell tool that can be used to inspect the DB
+_mongosh_ is a shell tool that can be used to inspect the DB. Documenation for this tool may be found at [this location](https://www.mongodb.com/docs/mongodb-shell/).
 
 ~~~~~
 msm@ubuntu-22-04-lts-template:~/Projects/oktopus/deploy/compose$ mongosh
