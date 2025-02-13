@@ -94,7 +94,14 @@ devices
 adapter>
 ~~~~~
 
-# MongoDB Go Driver
+# Controller Software
+
+## MongoDB Source
+
+ * <project_dir>/backend/services/mtp/adapter/internal/db/
+ * <project_dir>/backend/services/controller/internal/db
+
+## MongoDB Go Driver
 
 Oktopus Controller uses the [MongoDB Go Driver](https://github.com/mongodb/mongo-go-driver) library.
 
