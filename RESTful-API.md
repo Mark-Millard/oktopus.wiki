@@ -1,8 +1,10 @@
-## REST API
+## REST API Overview
 
 Note that the GUI does not provide complete control over device management (i.e. removing an offline device). For this you will need to use the REST API.
 
 The RESTful API can be found at [Oktopus Controller REST API](https://documenter.getpostman.com/view/18932104/2s93eR3vQY).
+
+## REST API Details
 
 ### Listing Registered Devices
 
