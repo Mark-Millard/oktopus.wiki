@@ -88,7 +88,7 @@ local          72.00 KiB
 
 ### Display Tables or Collections
 
-To list or show the database tables, first select the database with "use" command and then display the tables with the "show" command:
+To list or show the database tables, first select the database with "**use**" command and then display the tables with the "**show**" command:
 
 ~~~~~
 test> use adapter
@@ -100,8 +100,10 @@ adapter>
 
 #### Collection Help
 
+The following _mongosh_ command may be used to obtain help on the "**devices**" collection:
+
 ~~~~~
-dapter> db.devices.help
+adapter> db.devices.help
 
   Collection Class:
 
@@ -175,9 +177,25 @@ dapter> db.devices.help
     updateSearchIndex                          Updates the sepecified search index.
 ~~~~~
 
+#### Collection Key Informations
+
+To obtain information about the Collection index keys, you can use the "**getIndexKeys**" and "**getIndexSpecs**" functions on the collection. For example:
+
+~~~~~
+adapter> db.devices.getIndexKeys()
+[ { _id: 1 }, { sn: 1 } ]
+adapter> db.devices.getIndexSpecs()
+[
+  { v: 2, key: { _id: 1 }, name: '_id_' },
+  { v: 2, key: { sn: 1 }, name: 'sn_1', unique: true }
+]
+~~~~~
+
 # Controller Software
 
 ## MongoDB Source
+
+The following source directories contain the Go software implementation for the Mongo DB interface:
 
  * <project_dir>/backend/services/mtp/adapter/internal/db/
  * <project_dir>/backend/services/mtp/adapter/internal/reqs
