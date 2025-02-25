@@ -177,7 +177,7 @@ adapter> db.devices.help
     updateSearchIndex                          Updates the sepecified search index.
 ~~~~~
 
-#### Collection Key Informations
+#### Collection Key Information
 
 To obtain information about the Collection index keys, you can use the "**getIndexKeys**" and "**getIndexSpecs**" functions on the collection. For example:
 
@@ -189,6 +189,13 @@ adapter> db.devices.getIndexSpecs()
   { v: 2, key: { _id: 1 }, name: '_id_' },
   { v: 2, key: { sn: 1 }, name: 'sn_1', unique: true }
 ]
+~~~~~
+
+#### Object Query
+
+To list the objects inserted into a Collection, use the "**find**" and "**findOne" functions on the collection. For example:
+
+~~~~~
 ~~~~~
 
 # Controller Software
@@ -216,3 +223,4 @@ Package include:
 * Docker and MongoDB: https://www.mongodb.com/resources/products/compatibilities/docker
 * Docker official image: https://hub.docker.com/_/mongo
 * mongosh documentation: https://www.mongodb.com/docs/mongodb-shell/
+* MongoDB Tutorials: https://www.w3schools.com/mongodb/index.php
