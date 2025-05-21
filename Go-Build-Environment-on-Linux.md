@@ -17,3 +17,9 @@ To test the Go installation, use
 ~~~~~
 go version
 ~~~~~
+
+>[!Note]
+> Vscode extensions for Go on Ubuntu 22.04 LTS requires Go version 1.21 or higher. To install a different version Go use
+> "wget https://go.dev/dl/go1.21.4.linux-amd64.tar.gz -O go.tar.gz"
+>
+> All release of Go can be found at [Go Download website](https://go.dev/dl/).
