@@ -40,3 +40,10 @@ You will need to install the VSCode language extension for Go. See below
 The following projects are part of the Oktopus eco-system:
 
 * Controller Docker Application - oktopus/backend/services/controller
+* File Server Docker Application - oktopus/backend/services/utils/file-server
+* MTP STOMP - oktopus/backend/services/mtp/stomp
+* MTP STOMP Adapter - oktopus/backend/services/mtp/stomp-adapter
+* MTP MQTT - oktopus/backend/services/mtp/mqtt
+* MTP MQTT Adapter - oktopus/backend/services/mtp/mqtt-adapter
+* MTP WS - oktopus/backend/services/mtp/ws
+* MTP WS Adapter - oktopus/backend/services/mtp/ws-adapter
