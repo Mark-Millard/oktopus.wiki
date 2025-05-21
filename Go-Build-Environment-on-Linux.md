@@ -32,3 +32,5 @@ go version
 # Install VSCode Go Language Extension
 
 You will need to install the VSCode language extension for Go. See below
+
+![VSCode Go Language Extension](https://github.com/Mark-Millard/oktopus/blob/auteur-dev/doc/images/vscode-go-extension-20250521.png)
