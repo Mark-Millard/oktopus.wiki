@@ -23,3 +23,6 @@ go version
 > "_wget https://go.dev/dl/go1.21.4.linux-amd64.tar.gz -O go.tar.gz_".
 >
 > All releases of Go can be found at [Go Download website](https://go.dev/dl/).
+>
+> sudo tar -xzvf go.tar.gz -C $HOME/bin
+> echo export PATH=$HOME/go/bin:$PATH >> ~/.profile
