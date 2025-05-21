@@ -24,5 +24,7 @@ go version
 >
 > All releases of Go can be found at [Go Download website](https://go.dev/dl/).
 >
+> Be sure to add the new version of Go to your PATH.
+>
 > sudo tar -xzvf go.tar.gz -C $HOME/bin; 
 > echo export PATH=$HOME/go/bin:$PATH >> ~/.profile
