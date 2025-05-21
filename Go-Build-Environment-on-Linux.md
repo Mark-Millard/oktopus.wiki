@@ -49,3 +49,7 @@ The following projects are part of the Oktopus eco-system:
 * MTP WS Adapter - oktopus/backend/services/mtp/ws-adapter
 * Abstract Adapter - oktopus/backend/services/mtp
 * ACS Server - oktopus/backend/services/acs
+
+## Controller Development
+
+Information on the development of the Oktopus Controller can be found at the [Controller Development wiki](https://github.com/Mark-Millard/oktopus/wiki/Controller-Development).
