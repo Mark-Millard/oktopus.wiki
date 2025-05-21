@@ -28,3 +28,7 @@ go version
 >
 > sudo tar -xzvf go.tar.gz -C $HOME/bin; 
 > echo export PATH=$HOME/go/bin:$PATH >> ~/.profile
+
+# Install VSCode Go Language Extension
+
+You will need to install the VSCode language extension for Go. See below
