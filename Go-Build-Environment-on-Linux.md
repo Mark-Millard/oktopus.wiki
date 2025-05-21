@@ -12,7 +12,7 @@ To install the Go programming language tools on Linux, use
 sudo apt-get update && sudo apt-get -y install golang-go
 ~~~~~
 
-To test the Go insallation, use
+To test the Go installation, use
 
 ~~~~~
 go version
