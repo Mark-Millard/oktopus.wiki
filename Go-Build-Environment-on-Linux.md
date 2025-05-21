@@ -47,4 +47,5 @@ The following projects are part of the Oktopus eco-system:
 * MTP MQTT Adapter - oktopus/backend/services/mtp/mqtt-adapter
 * MTP WS - oktopus/backend/services/mtp/ws
 * MTP WS Adapter - oktopus/backend/services/mtp/ws-adapter
+* Abstract Adapter - oktopus/backend/services/mtp
 * ACS Server - oktopus/backend/services/acs
