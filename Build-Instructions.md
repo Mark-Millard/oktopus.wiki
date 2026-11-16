@@ -63,6 +63,11 @@ oktopusp/controller      latest    0bedabefff69   2 months ago    23.3MB
 oktopusp/frontend        latest    aeffed1996e4   2 months ago    1.11GB
 ~~~~~
 
+>[!Note]
+> Use the following to just build the images, but not run the containers:
+>
+> COMPOSE_PROFILES=nats,controller,cwmp,mqtt,stomp,ws,adapter,frontend docker compose build
+
 ### Oktopus GUI
 
 To use the Gui, simply type "_localhost:80_" in a web browser. The first time it runs you will need to register as an Administrator User.
