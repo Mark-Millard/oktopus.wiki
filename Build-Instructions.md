@@ -67,6 +67,11 @@ oktopusp/frontend        latest    aeffed1996e4   2 months ago    1.11GB
 > Use the following to just build the images, but not run the containers:
 >
 > COMPOSE_PROFILES=nats,controller,cwmp,mqtt,stomp,ws,adapter,frontend docker compose build
+>
+> Add the following to cut the parallel load down. Twelve builds pulling base images and npm packages at once can starve the connection
+> and cause the build to fail.
+>
+> COMPOSE_PARALLEL_LIMIT=3 
 
 ### Oktopus GUI
 
